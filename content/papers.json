@@ -1,0 +1,168 @@
+[
+  {
+    "id": "society",
+    "title": "A Society of AI Scientists",
+    "authors": [
+      "Rehaan Ahmad",
+      "Myles Anderson",
+      "Ao Qu",
+      "Mars Gao",
+      "Yubin Kim",
+      "Josiah Aklilu",
+      "Alfonso Amayuelas",
+      "Summer Eunhyung Ann",
+      "Riccardo Cadei",
+      "Sajib Acharjee Dip",
+      "Nadim Farhat",
+      "Akash Haridas",
+      "Shih-Cheng Huang",
+      "Yukun Huang",
+      "Zhihan Jiang",
+      "Lars Benedikt Kaesberg",
+      "Art Kanke",
+      "Daniel Kim",
+      "Bo-Han Lai",
+      "Kayla Leung",
+      "Jianping Li",
+      "Zhanzhao Li",
+      "Kazi Mehrab",
+      "Kanwal Mehreen",
+      "Michael Moor",
+      "Ajinkya Kiran Mulay",
+      "Raj Palleti",
+      "Pouya Sadeghi",
+      "Arth Singh",
+      "Manan Tayal",
+      "Tao Tu",
+      "Lino Le Van",
+      "Abdul Waheed",
+      "Fiona Y. Wang",
+      "Lukas Weidener",
+      "Zhen Wu",
+      "Xuhai “Orson” Xu",
+      "Dingling Yao",
+      "Rojin Ziaei",
+      "Boyang Zhong",
+      "Haotian Zong",
+      "Markus J. Buehler",
+      "Samuel Schmidgall"
+    ],
+    "authorPreview": {"first": 5, "last": 3},
+    "group": "publications",
+    "year": 2026,
+    "venues": [
+      "alphaXiv Technical Report"
+    ],
+    "url": "https://www.alphaxiv.org/abs/2611.society-ai-scientists",
+    "pdf": "a-society-of-ai-scientists.pdf",
+    "venueUrl": null,
+    "corresponding": false,
+    "equal": []
+  },
+  {
+    "id": "serendipity",
+    "title": "Serendipity Without Intrusiveness: Recommending Conversation Opportunities through Norm-Governed Initiative in Proactive AI Assistants",
+    "authors": [
+      "Haotian Zong",
+      "Gillian K. Hadfield"
+    ],
+    "group": "publications",
+    "year": 2026,
+    "venues": [
+      "NeurIPS Workshop: Personalized, Aligned, Long-Term Memory for AI Systems [Spotlight]",
+      "International Conference on the Social Impact of AI",
+      "Machine Ethics and Reasoning in AI Workshop"
+    ],
+    "url": "https://www.alphaxiv.org/abs/2611.norm-governed-proactive-assistant-initiative",
+    "pdf": "serendipity-without-intrusiveness.pdf",
+    "linkTitleToPdf": false,
+    "openreview": "https://openreview.net/forum?id=Rohv7Ls0MR",
+    "venueUrl": "https://palm-neurips-2026.github.io/",
+    "corresponding": true,
+    "equal": []
+  },
+  {
+    "id": "verification",
+    "title": "AI-Native Academia Should Build a Community Verification Layer",
+    "authors": [
+      "Haotian Zong",
+      "Luhao Zhang"
+    ],
+    "group": "publications",
+    "year": 2026,
+    "venues": [
+      "NeurIPS Workshop: AI-Native Academia: Authorship, Peer Review, and Conference Governance under AI"
+    ],
+    "url": "https://arxiv.org/abs/2610.30549",
+    "openreview": "https://openreview.net/forum?id=ejjEMC9Op0",
+    "venueUrl": "https://ai-native-academia.github.io/",
+    "corresponding": true,
+    "equal": []
+  },
+  {
+    "id": "i-calm",
+    "title": "I-CALM: Incentivizing Confidence-Aware Abstention for LLM Selective Answering",
+    "authors": [
+      "Haotian Zong",
+      "Binze Li",
+      "Yufei Long",
+      "Sinyin Chang",
+      "Jialong Wu",
+      "Gillian K. Hadfield"
+    ],
+    "group": "publications",
+    "year": 2026,
+    "venues": [
+      "ICML Workshop: Epistemic Intelligence in Machine Learning"
+    ],
+    "url": "https://arxiv.org/abs/2604.03904",
+    "venueUrl": "https://eiml.cc/archive/eiml2/",
+    "corresponding": true,
+    "equal": [
+      "Haotian Zong",
+      "Binze Li"
+    ]
+  },
+  {
+    "id": "diversity",
+    "title": "An Experienced Racial-Ethnic Diversity Dataset in the United States Using Human Mobility Data",
+    "authors": [
+      "Wenfei Xu",
+      "Zhuojun Wang",
+      "Nada Attia",
+      "Youssef Attia",
+      "Yucheng Zhang",
+      "Haotian Zong"
+    ],
+    "group": "publications",
+    "year": 2024,
+    "venues": [
+      "Scientific Data"
+    ],
+    "url": "https://www.nature.com/articles/s41597-024-03490-y",
+    "venueUrl": null,
+    "corresponding": false,
+    "equal": []
+  },
+  {
+    "id": "heroes",
+    "title": "Heroes on Strike: Trends in Global Health Worker Protests During COVID-19",
+    "authors": [
+      "Sorcha A. Brophy",
+      "Veena Sriram",
+      "Haotian Zong",
+      "Chloei Andres",
+      "Maria Paz Mawyin",
+      "Narayanan Gopalan Lakshmi"
+    ],
+    "group": "publications",
+    "year": 2022,
+    "venues": [
+      "Accountability Note, Accountability Research Center, American University"
+    ],
+    "url": "https://accountabilityresearch.org/publication/heroes-on-strike-trends-in-global-health-worker-protests-during-covid-19/",
+    "venueUrl": null,
+    "corresponding": false,
+    "equal": []
+  }
+]

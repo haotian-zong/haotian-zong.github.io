@@ -1,0 +1,217 @@
+{
+  "experience": {
+    "education": [
+      {
+        "institution": "Johns Hopkins University",
+        "degree": "PhD candidate in Applied Mathematics and Statistics",
+        "showPhdAdvisor": true,
+        "dates": "Aug 2024 – Present"
+      },
+      {
+        "institution": "University of Chicago",
+        "degree": "BS in Statistics and BA in Economics",
+        "honors": "summa cum laude",
+        "distinction": "Elected to Phi Beta Kappa in 2023",
+        "dates": "Sep 2020 – Jun 2024"
+      }
+    ],
+    "industry": [
+      {
+        "company": "Castleton Commodities International",
+        "position": "Data Science and AI Engineer Intern",
+        "dates": "Jun 2023 – Aug 2023"
+      },
+      {
+        "company": "EdLight",
+        "position": "Computer Vision Software Engineering Intern",
+        "dates": "Dec 2022 – Mar 2023"
+      },
+      {
+        "company": "Breakthrough Fuel",
+        "position": "Data Analytics Engineering Intern",
+        "dates": "Jun 2022 – Aug 2022"
+      },
+      {
+        "company": "Kikori",
+        "position": "Data Analytics Intern",
+        "dates": "Dec 2021 – Mar 2022"
+      }
+    ],
+    "research": [
+      {
+        "position": "Graduate Research Assistant",
+        "affiliation": "Department of Computer Science, Johns Hopkins University",
+        "supervisor": "Gillian K. Hadfield",
+        "dates": "Sep 2025 – Present"
+      },
+      {
+        "position": "Graduate Research Assistant",
+        "affiliation": "Department of Applied Math and Statistics, Johns Hopkins University",
+        "supervisor": "Luhao Zhang",
+        "dates": "Aug 2024 – Present"
+      },
+      {
+        "position": "Research Fellow",
+        "affiliation": "Supervised Program for Alignment Research (SPAR)",
+        "supervisor": "Aydin Mohseni",
+        "dates": "Sep 2026 – Dec 2026"
+      },
+      {
+        "position": "Undergraduate Research Assistant",
+        "affiliation": "Booth School of Business, University of Chicago",
+        "supervisor": "Barış Ata",
+        "dates": "Mar 2024 – Jul 2024"
+      },
+      {
+        "position": "Undergraduate Researcher",
+        "affiliation": "Department of Computer Science, University of Chicago",
+        "supervisor": "Yuxin Chen",
+        "dates": "Mar 2023 – Feb 2024"
+      },
+      {
+        "position": "Undergraduate Research Assistant",
+        "affiliation": "Department of Political Science, University of Chicago",
+        "supervisor": "Molly Offer-Westort",
+        "dates": "Aug 2022 – Dec 2022"
+      },
+      {
+        "position": "Undergraduate Research Assistant",
+        "affiliation": "Mansueto Institute for Urban Innovation, University of Chicago",
+        "supervisor": "Wenfei Xu",
+        "dates": "Mar 2022 – Jul 2022"
+      },
+      {
+        "position": "Undergraduate Research Assistant",
+        "affiliation": "Harris School of Public Policy, University of Chicago",
+        "supervisor": "Sorcha A. Brophy",
+        "dates": "Jun 2021 – Feb 2022"
+      }
+    ]
+  },
+  "talks": [
+    {
+      "title": "Off-Policy Evaluation of One-Shot Interventions with Endogenous Regime Switching",
+      "venue": "INFORMS Annual Meeting",
+      "dates": "Nov 2026",
+      "type": "Contributed talk or poster"
+    },
+    {
+      "title": "Serendipity Without Intrusiveness: Recommending Conversation Opportunities through Norm-Governed Initiative in Proactive AI Assistants",
+      "linkTitleToResearch": false,
+      "venue": "International Conference on the Social Impact of AI",
+      "dates": "Nov 2026",
+      "url": "https://www.siai.co/",
+      "type": "Contributed talk or poster"
+    },
+    {
+      "title": "Cost-Aware Sequential Testing for Human-in-the-Loop LLM Tasks",
+      "venue": "Eastern Conference on Mathematical Finance",
+      "dates": "Oct 2025",
+      "url": "https://sites.google.com/view/ecmf9/home",
+      "type": "Contributed talk or poster"
+    },
+    {
+      "title": "Cost-Aware Sequential Testing for Human-in-the-Loop LLM Tasks",
+      "venue": "Johns Hopkins Data Science and AI Institute Symposium",
+      "dates": "Sep 2025",
+      "url": "https://ictr.johnshopkins.edu/event/data-science-and-ai-institute-fall-2025-symposium/",
+      "type": "Contributed talk or poster"
+    },
+    {
+      "title": "Cost-Aware Sequential Testing for Human-in-the-Loop LLM Tasks",
+      "venue": "EC Workshop on Information Economics × Large Language Models",
+      "dates": "Jul 2025",
+      "type": "Contributed talk or poster",
+      "url": "https://sites.google.com/view/ec25-information-economics-llm"
+    },
+    {
+      "title": "Optimal Sequential Hypothesis Testing with Costly Information Acquisition",
+      "venue": "INFORMS Annual Meeting",
+      "dates": "Oct 2024",
+      "type": "Invited talk"
+    }
+  ],
+  "teaching": [
+    {
+      "course": "Stochastic Processes and Applications to Finance I",
+      "code": "EN.553.627",
+      "organization": "Johns Hopkins University",
+      "role": "Graduate Teaching Assistant",
+      "dates": "Fall 2025"
+    },
+    {
+      "course": "Bayesian Statistics",
+      "code": "EN.553.632",
+      "organization": "Johns Hopkins University",
+      "role": "Graduate Teaching Assistant",
+      "dates": "Spring 2025"
+    },
+    {
+      "course": "Mathematical Statistics",
+      "code": "EN.553.630",
+      "organization": "Johns Hopkins University",
+      "role": "Graduate Teaching Assistant",
+      "dates": "Fall 2024"
+    },
+    {
+      "course": "Discrete Mathematics",
+      "code": "CMSC 27100",
+      "organization": "University of Chicago",
+      "role": "Undergraduate Academic Grader",
+      "dates": "Winter 2022"
+    }
+  ],
+  "service": [
+    {
+      "role": "Referee",
+      "organization": "AI4GOOD Workshop at NeurIPS",
+      "dates": "2026"
+    },
+    {
+      "role": "Referee",
+      "organization": "AAAI/ACM Conference on AI, Ethics, and Society (AIES)",
+      "dates": "2026"
+    },
+    {
+      "role": "Referee",
+      "organization": "International Conference on the Social Impact of AI (SIAI)",
+      "dates": "2026"
+    },
+    {
+      "role": "Real Analysis Tutor",
+      "organization": "Department of Applied Mathematics and Statistics, Johns Hopkins University",
+      "dates": "2026"
+    },
+    {
+      "role": "Stochastic Control Reading Group Coordinator",
+      "organization": "Johns Hopkins University, Columbia University, Stanford University",
+      "dates": "2025",
+      "url": "https://sites.google.com/view/controlreadinggroup/home"
+    },
+    {
+      "role": "First-Year Seminar Organizer",
+      "organization": "Department of Applied Mathematics and Statistics, Johns Hopkins University",
+      "dates": "2024–2025"
+    },
+    {
+      "role": "Peer Mentor",
+      "organization": "Prototype for Success Program, University of Chicago",
+      "dates": "2022–2023"
+    },
+    {
+      "role": "Co-Founder and Board Member",
+      "organization": "Alumni Association of Beijing 101 High School International Department",
+      "dates": "2021–2023"
+    },
+    {
+      "role": "Committee Member",
+      "organization": "International Student Advisory Committee, University of Chicago",
+      "dates": "2020–2022"
+    },
+    {
+      "role": "Intern",
+      "organization": "Alumni Relations and Development, University of Chicago",
+      "dates": "2021"
+    }
+  ]
+}
